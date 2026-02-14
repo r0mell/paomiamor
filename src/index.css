@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Great+Vibes&family=Handlee&display=swap');
+
+:root {
+  font-family: 'Cormorant Garamond', serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #5b2636;
+  background-color: #f7c3d4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: #5b2636;
+  --ink-light: #7a3b51;
+  --accent: #c13c61;
+  --font-script: 'Great Vibes', cursive;
+  --font-display: 'Handlee', cursive;
+  --font-accent: 'Cormorant Garamond', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f7c3d4;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}
